@@ -1,0 +1,1 @@
+You can rearrange items by Drag and Dropping them to any position. To Drag and Drop, click and hold an icon for 250ms and then drag it to the desired position.

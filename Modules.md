@@ -1,4 +1,4 @@
-**Modules are blocks shown on the sides of the Homarr dashboard that display information. They can be enabled in settings.**
+**Modules are blocks that display all kinds of information. They can be enabled in settings.**
 
 ## Clock Module
 The Clock Module will display the current time and date.

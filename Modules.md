@@ -7,7 +7,7 @@ The Clock Module will display the current time and date.
 The Calendar Module uses [integrations](https://github.com/ajnart/homarr/wiki/Integrations) to display new content.
 
 ## Weather Module
-The Weather Module uses your device's location to display the current, highest, and lowest temperature.
+The Weather Module uses your location to display the current, highest, and lowest temperature.
 
 ## Search Bar
 The Search Bar will open any Search Query after the Query URL you've specified in settings.<br>

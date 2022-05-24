@@ -1,0 +1,1 @@
+_The Homarr Wiki adds to the [readme.md](https://github.com/ajnart/homarr#readme) and gives you more information about the project._

@@ -6,6 +6,7 @@
 2. Change the name of the `.json` file and the name in the `.json` file to any name you want *(just make sure it's different)*.
 3. Drag-and-Drop the file into the Homarr tab in your browser.
 
+![firefox_7zQOy4DZ83](https://user-images.githubusercontent.com/71191962/170117732-0615d496-6d7d-49d8-aad3-5671c4437ee4.gif)
 
 ### Using a Filebrowser
 1. Locate your mounted `default.json` file.

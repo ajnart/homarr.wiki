@@ -1,22 +1,23 @@
 **Homarr natively integrates with your services. Here is a list of all supported services.**
 
-### Emby
+### [Emby](https://emby.media/)
 *The Emby integration is still in development.*
 
-### Lidarr
+### [Lidarr](https://lidarr.audio/)
 *The Lidarr integration is still in development.*
 
-### Sonarr
+### [Sonarr](https://sonarr.tv/)
 The Sonarr integration display upcoming media releases in the [Calendar](#).<br>
 Make a new API key in `Advanced > Security > Create new API key`.
+![image](https://user-images.githubusercontent.com/71191962/170116621-1bcb7e00-451d-4427-a462-05425540a749.png)
 
-### Plex
+### [Plex](https://www.plex.tv/)
 *The Plex integration is still in development.*
 
-### Radarr
-The Ranarr integration display upcoming media releases in the [Calendar](#).<br>
+### [Radarr](https://radarr.video/)
+The Radarr integration display upcoming media releases in the [Calendar](#).<br>
 Make a new API key in `Advanced > Security > Create new API key`.
+![image](https://user-images.githubusercontent.com/71191962/170116634-6901f4c6-f54c-4cb3-aff5-b2ec123508b0.png)
 
-
-### qBittorent
+### [qBittorent](https://www.qbittorrent.org/)
 *The qBittorent integration is still in development.*

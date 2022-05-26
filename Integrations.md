@@ -8,11 +8,18 @@ The Deluge displays your active torrents in the Torrent module, showing: Name, D
 *The Emby integration is still in development.*
 
 ### [Lidarr](https://lidarr.audio/)
-*The Lidarr integration is still in development.*
+The Lidarr integration displays upcoming media releases in the [Calendar](https://github.com/ajnart/homarr/wiki/Modules#calendar-module).<br>
+Make a new API key in `Settings > General > Security > API Key`.
+![image](https://user-images.githubusercontent.com/71191962/170116634-6901f4c6-f54c-4cb3-aff5-b2ec123508b0.png)
+
+### [Readarr](https://readarr.com/)
+The Readarr integration displays upcoming media releases in the [Calendar](https://github.com/ajnart/homarr/wiki/Modules#calendar-module).<br>
+Make a new API key in `Settings > General > Security > API Key`.
+![image](https://user-images.githubusercontent.com/71191962/170116634-6901f4c6-f54c-4cb3-aff5-b2ec123508b0.png)
 
 ### [Sonarr](https://sonarr.tv/)
 The Sonarr integration displays upcoming media releases in the [Calendar](https://github.com/ajnart/homarr/wiki/Modules#calendar-module).<br>
-Make a new API key in `Advanced > Security > Create new API key`.
+Make a new API key in `Settings > General > Security > API Key`.
 ![image](https://user-images.githubusercontent.com/71191962/170116621-1bcb7e00-451d-4427-a462-05425540a749.png)
 
 ### [Plex](https://www.plex.tv/)
@@ -20,7 +27,7 @@ Make a new API key in `Advanced > Security > Create new API key`.
 
 ### [Radarr](https://radarr.video/)
 The Radarr integration displays upcoming media releases in the [Calendar](https://github.com/ajnart/homarr/wiki/Modules#calendar-module).<br>
-Make a new API key in `Advanced > Security > Create new API key`.
+Make a new API key in `Settings > General > Security > API Key`.
 ![image](https://user-images.githubusercontent.com/71191962/170116634-6901f4c6-f54c-4cb3-aff5-b2ec123508b0.png)
 
 ### [qBittorent](https://www.qbittorrent.org/)

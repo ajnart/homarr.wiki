@@ -1,5 +1,11 @@
 **Modules are blocks that display all kinds of information. They can be enabled in settings.**
 
+## Torrent Module
+The Torrent Module uses [integrations](https://github.com/ajnart/homarr/wiki/Integrations) to display a list of torrents in a list with: Name, Download/Upload speed, and Progress.
+
+![image](https://user-images.githubusercontent.com/71191962/170562085-13c61003-5d99-4c7d-be53-6707401f020f.png)
+
+
 ## Clock Module
 The Clock Module will display the current time and date.
 
